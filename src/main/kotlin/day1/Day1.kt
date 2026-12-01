@@ -2,8 +2,7 @@ package day1
 
 import java.io.File
 
-class Day1 {
-    val input = File("src/main/kotlin/day1/input.txt")
+class Day1(private val input: File = File("src/main/kotlin/day1/input.txt")) {
 
     fun getSolution1(): Int {
         val ids = input.readLines().map { it.toInt() }
