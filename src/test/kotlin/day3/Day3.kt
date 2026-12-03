@@ -11,14 +11,14 @@ class Day3Test {
     @Test
     fun `solution 1`() {
         val actual = sut.getSolution1()
-        val expected = 30
+        val expected = 91
         assertEquals(expected, actual)
     }
 
     @Test
     fun `solution 2`() {
         val actual = sut.getSolution2()
-        val expected = 0
+        val expected = 196
         assertEquals(expected, actual)
     }
 }
